@@ -195,7 +195,7 @@ After training on a balanced dataset:
 - Matplotlib 3.10.0
 
 ## Author
-StegoShield Development Team
+Rama Shankar Singh
 
 ## Disclaimer
 This tool is for **authorized security analysis and educational purposes only**. Misuse for unauthorized access or unethical purposes is prohibited.
